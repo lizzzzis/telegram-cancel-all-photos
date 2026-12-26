@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+package-lock.json
+Film/Stage
+Film/Frames/
+Film/out/
+Film/check/
+*.mp4
+*.zip
+*.mov
+*.tmp
